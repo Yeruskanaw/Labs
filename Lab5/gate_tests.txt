@@ -1,0 +1,12 @@
+test_budget (test_gate.GateTests.test_budget) ... ok
+test_disabled_decoy (test_gate.GateTests.test_disabled_decoy) ... ok
+test_exhaustive_gate_invariant (test_gate.GateTests.test_exhaustive_gate_invariant) ... ok
+test_invalid_action (test_gate.GateTests.test_invalid_action) ... ok
+test_negative_budget_invalid (test_gate.GateTests.test_negative_budget_invalid) ... ok
+test_valid_decoy (test_gate.GateTests.test_valid_decoy) ... ok
+test_zero_budget (test_gate.GateTests.test_zero_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

@@ -1,0 +1,60 @@
+{
+  "config": {
+    "rounds": 36,
+    "budget": 34,
+    "alpha": 0.35,
+    "gamma": 0.3,
+    "epsilon": 0.2
+  },
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "scenarios": [
+    "standard"
+  ],
+  "conditions": [
+    {
+      "name": "E1",
+      "adaptive_opponent": false,
+      "adaptive_defender": false,
+      "deception": false
+    },
+    {
+      "name": "E2",
+      "adaptive_opponent": true,
+      "adaptive_defender": false,
+      "deception": false
+    },
+    {
+      "name": "E3",
+      "adaptive_opponent": false,
+      "adaptive_defender": true,
+      "deception": false
+    },
+    {
+      "name": "E4",
+      "adaptive_opponent": true,
+      "adaptive_defender": true,
+      "deception": false
+    },
+    {
+      "name": "E5",
+      "adaptive_opponent": true,
+      "adaptive_defender": true,
+      "deception": true
+    }
+  ],
+  "scenario_parameters": {
+    "standard": {
+      "before": 0.25,
+      "after": 0.65,
+      "alert_sensitivity": 0.86,
+      "false_alert": 0.12
+    }
+  },
+  "synthetic_only": true
+}

@@ -1,0 +1,25 @@
+test_aggregate_pairs (test_arena.ArenaTests.test_aggregate_pairs) ... ok
+test_artifacts_and_no_overwrite (test_arena.ArenaTests.test_artifacts_and_no_overwrite) ... ok
+test_bad_inputs (test_arena.ArenaTests.test_bad_inputs) ... ok
+test_experimental_matrix (test_arena.ArenaTests.test_experimental_matrix) ... ok
+test_metrics_from_trace (test_arena.ArenaTests.test_metrics_from_trace) ... ok
+test_missed_and_censored_not_zero (test_arena.ArenaTests.test_missed_and_censored_not_zero) ... ok
+test_new_episode_resets_learning (test_arena.ArenaTests.test_new_episode_resets_learning) ... ok
+test_q_learning_update (test_arena.ArenaTests.test_q_learning_update) ... ok
+test_replay (test_arena.ArenaTests.test_replay) ... ok
+test_same_budget_and_horizon (test_arena.ArenaTests.test_same_budget_and_horizon) ... ok
+test_same_static_exogenous_pressure (test_arena.ArenaTests.test_same_static_exogenous_pressure) ... ok
+test_static_and_adaptive_pressure (test_arena.ArenaTests.test_static_and_adaptive_pressure) ... ok
+test_zero_budget_fails_closed (test_arena.ArenaTests.test_zero_budget_fails_closed) ... ok
+test_budget (test_gate.GateTests.test_budget) ... ok
+test_disabled_decoy (test_gate.GateTests.test_disabled_decoy) ... ok
+test_exhaustive_gate_invariant (test_gate.GateTests.test_exhaustive_gate_invariant) ... ok
+test_invalid_action (test_gate.GateTests.test_invalid_action) ... ok
+test_negative_budget_invalid (test_gate.GateTests.test_negative_budget_invalid) ... ok
+test_valid_decoy (test_gate.GateTests.test_valid_decoy) ... ok
+test_zero_budget (test_gate.GateTests.test_zero_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.078s
+
+OK

@@ -1,0 +1,6 @@
+Pre-experiment Hypotheses
+
+- E2 vs. E1: An adaptive attacker is expected to increase the compromise rate against a fixed defender.
+- E3 vs. E1: A learning defender is expected to reduce the compromise rate by adapting its decisions based on reward feedback.
+- E5 vs. E4: Decoy availability may reduce compromises but increase resource consumption.
+- Trade-off: More active defensive actions may improve security while depleting the limited budget faster.
